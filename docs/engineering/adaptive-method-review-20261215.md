@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/unit-tests.html
 - https://standards.ieee.org/ieee/29119-4/7500/
+
+## Preservation-oriented verification (NOT_RUN)
+
+Recover original rule table and documented priority before evaluating controller. In a synthetic input trace, simultaneous boundary and opponent indications must resolve according to the existing approved priority; missing/invalid sensor data must not be treated as proof of a safe arena. Observe controller output on fixture, then separately record physical bench evidence only with operator authorization and a safely restrained setup. Record build revision, input trace and expected/observed state; do not tune or expand real combat capability in this proposal. Existing academic baseline remains intact. [NASA V&V](https://www.nasa.gov/reference/5-0-product-realization/).
